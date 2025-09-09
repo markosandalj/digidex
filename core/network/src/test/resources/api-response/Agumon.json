@@ -1,0 +1,70 @@
+{
+    "id": 1,
+    "name": "Agumon",
+    "xAntibody": false,
+    "images": [
+        {
+            "href": "https://digi-api.com/images/digimon/w/Agumon.png",
+            "transparent": false
+        }
+    ],
+    "levels": [
+        {
+            "id": 1,
+            "level": "Rookie"
+        }
+    ],
+    "types": [
+        {
+            "id": 1,
+            "type": "Reptile"
+        }
+    ],
+    "attributes": [
+        {
+            "id": 2,
+            "attribute": "Vaccine"
+        }
+    ],
+    "fields": [
+        {
+            "id": 5,
+            "field": "Nature Spirits",
+            "image": "https://digi-api.com/images/etc/fields/Nature_Spirits.png"
+        }
+    ],
+    "releaseDate": "1997-06-26",
+    "descriptions": [
+        {
+            "origin": "digimon_reference_book",
+            "language": "en_us",
+            "description": "A Reptile Digimon whose name and design are derived from the onomatopoeia for biting. It has grown up and become able to walk on two legs, and has an appearance like a small dinosaur."
+        }
+    ],
+    "skills": [
+        {
+            "id": 1,
+            "skill": "Baby Flame",
+            "translation": "Baby Flame",
+            "description": "Spits flame breath from its mouth to attack the opponent."
+        }
+    ],
+    "priorEvolutions": [
+        {
+            "id": 1,
+            "digimon": "Koromon",
+            "condition": null,
+            "image": "https://digi-api.com/images/digimon/w/Koromon.png",
+            "url": "https://digi-api.com/api/v1/digimon/koromon"
+        }
+    ],
+    "nextEvolutions": [
+        {
+            "id": 2,
+            "digimon": "Greymon",
+            "condition": null,
+            "image": "https://digi-api.com/images/digimon/w/Greymon.png",
+            "url": "https://digi-api.com/api/v1/digimon/greymon"
+        }
+    ]
+}

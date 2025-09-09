@@ -1,0 +1,17 @@
+{
+    "content": [
+        {
+            "name": "Agumon",
+            "href": "https://digi-api.com/api/v1/digimon/1",
+            "image": "https://digi-api.com/images/digimon/w/Agumon.png"
+        }
+    ],
+    "pageable": {
+        "currentPage": 0,
+        "elementsOnPage": 1,
+        "totalElements": 1,
+        "totalPages": 1,
+        "previousPage": null,
+        "nextPage": null
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "content": [
+        {
+            "name": "Agumon",
+            "href": "https://digi-api.com/api/v1/digimon/1",
+            "image": "https://digi-api.com/images/digimon/w/Agumon.png"
+        },
+        {
+            "name": "Gabumon",
+            "href": "https://digi-api.com/api/v1/digimon/2",
+            "image": "https://digi-api.com/images/digimon/w/Gabumon.png"
+        },
+        {
+            "name": "Biyomon",
+            "href": "https://digi-api.com/api/v1/digimon/3",
+            "image": "https://digi-api.com/images/digimon/w/Biyomon.png"
+        }
+    ],
+    "pageable": {
+        "currentPage": 0,
+        "elementsOnPage": 20,
+        "totalElements": 1422,
+        "totalPages": 72,
+        "previousPage": null,
+        "nextPage": "https://digi-api.com/api/v1/digimon?page=1"
+    }
+}
